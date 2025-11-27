@@ -14,6 +14,7 @@ public class AddSubtract {
 
         int sum = num1 + num2;
         int difference = num1 - num2;
+        int mul = num1 * num2;
 
         System.out.println("Addition: " + sum);
         System.out.println("Subtraction: " + difference);
@@ -21,8 +22,3 @@ public class AddSubtract {
         input.close();
     }
 }
-
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/ptlvaibhav/It035-pract.git
-git push -u origin main
