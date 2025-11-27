@@ -16,8 +16,18 @@ public class AddSubtract {
         int difference = num1 - num2;
         int mul = num1 * num2;
 
+        double division;
+        if (num2 != 0) {
+            division = num1 / num2;
+        } else {
+            division = Double.NaN;   // Not a Number
+        }
+
         System.out.println("Addition: " + sum);
         System.out.println("Subtraction: " + difference);
+        System.out.println("Multiply: " + mul);
+        System.out.println("Division: " + (num2 != 0 ? division : "Cannot divide by zero"));
+
  
         input.close();
     }
